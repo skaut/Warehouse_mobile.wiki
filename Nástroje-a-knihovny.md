@@ -1,0 +1,1 @@
+Seznam použitých nástrojů a knihoven
