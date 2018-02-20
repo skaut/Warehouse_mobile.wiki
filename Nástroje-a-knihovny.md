@@ -4,5 +4,4 @@ QA:
 * TDD?
 
 Pluginy:
-* Určitě mrknout na https://market.nativescript.org/plugins/nativescript-barcodescanner
-* Podívat se po zajímavých UI pluginech?
+* https://market.nativescript.org/plugins/nativescript-barcodescanner
