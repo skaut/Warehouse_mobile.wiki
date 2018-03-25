@@ -5,6 +5,8 @@
 **Obě varianty:**
 V WarehouseMobileApp/app/app.module.ts přidat do imports NativeScriptFormsModule (pro login page) a HttpClientModule pro Http requesty + případně NativeScriptRouterModule a NativeScriptRouterModule.forRoot(routes - vlastní pole možných cest v app.routing.ts) pro navigaci.
 
+Aplikace používá knihovnu https://github.com/mkloubert/nativescript-xmlobjects, která je potřeba nainstalovat.
+
 **Varianta A (doporučuji kopírovat včetně importů a na konci odstranit nepoužité):**
 1. Z WarehouseMobileApp/app/entities/user/ - ze souboru user.service.ts metody login() a buildLoginBody()
 2. Z WarehouseMobileApp/app/entities/user/ - ze souboru user.ts
