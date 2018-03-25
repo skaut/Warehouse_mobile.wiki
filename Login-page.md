@@ -1,6 +1,6 @@
 **Existují dvě varianty integrace loginu:**
-A) Využít čistě login request a login request parser (málo souborů).
-B) Využít proces přihlášení skládající se z login requestu, userDetail requestu a userRoleAll requestu + parsování odpovědí (podstatně více souborů).
+* A) Využít čistě login request a login request parser (málo souborů).
+* B) Využít proces přihlášení skládající se z login requestu, userDetail requestu a userRoleAll requestu + parsování odpovědí (podstatně více souborů).
 
 **Obě varianty:**
 V WarehouseMobileApp/app/app.module.ts přidat do imports NativeScriptFormsModule (pro login page) a HttpClientModule pro Http requesty + případně NativeScriptRouterModule a NativeScriptRouterModule.forRoot(routes - vlastní pole možných cest v app.routing.ts) pro navigaci.
