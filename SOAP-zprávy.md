@@ -41,7 +41,19 @@ Přehled použitých SOAP zpráv pro jednotlivé agendy/stránky:
 
 ## Inventarizace
 
-[]() - založení inventury
+[StockTakingInsert](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=StockTakingInsert) - založení inventury
+
+**NEFUNGUJE, SERVER VRACÍ error 500**
+
+* **Parametry zprávy:**
+ * pozor, vyžaduje obálkový `stockTakingInsertInput`
+ * ID_Login: 
+ * ID_Unit: (identifikátor jednotky)
+ * ID: (identifikator aplikace)
+ * ID_StockTakingState: new
+ * WarehouseList: { int: (id skladu), int: (id skladu) }
+
+![Minimal working example - StockTakingInsert](images/StockTakingInsert.png)
 
 [StockTakingAll](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=StockTakingAll) - načtení seznamu inventur
 
