@@ -32,10 +32,11 @@ Přehled použitých SOAP zpráv pro jednotlivé agendy/stránky:
 
 ## Načtení majetku
 
-[WarehouseItemDetail]() - detail položky majetku
-* Parametry zprávy (minimal working example):
+[WarehouseItemDetail](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=WarehouseItemDetail) - detail položky majetku
+* Parametry zprávy:
  * ID_Login: 
  * ID: (identifikátor předmětu)
 
+![Minimal working example - WarehouseItemDetail](images/WarehouseItemDetail.png)
 
 ## Inventarizace
