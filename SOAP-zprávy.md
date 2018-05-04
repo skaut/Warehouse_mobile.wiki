@@ -11,7 +11,6 @@ Přehled použitých SOAP zpráv pro jednotlivé agendy/stránky:
  * IsInStock: false
  * IsCommercial: false 
 
-
 [WarehouseItemReservationInsert](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=WarehouseItemReservationInsert) - žádost o rezervaci
 * Parametry zprávy (minimal working example):
  * Pozor: Nutno obalit do warehouseItemReservation
@@ -26,5 +25,13 @@ Přehled použitých SOAP zpráv pro jednotlivé agendy/stránky:
  * Person: (jméno)
 
 ## Načtení skladu jednotky a majetku v nich
+
+## Načtení majetku
+
+[WarehouseItemDetail]() - detail položky majetku
+* Parametry zprávy (minimal working example):
+ * ID_Login: 
+ * ID: (identifikátor předmětu)
+
 
 ## Inventarizace
