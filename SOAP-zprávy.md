@@ -33,10 +33,37 @@ Přehled použitých SOAP zpráv pro jednotlivé agendy/stránky:
 ## Načtení majetku
 
 [WarehouseItemDetail](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=WarehouseItemDetail) - detail položky majetku
-* Parametry zprávy:
+* **Parametry zprávy:**
  * ID_Login: 
  * ID: (identifikátor předmětu)
 
 ![Minimal working example - WarehouseItemDetail](images/WarehouseItemDetail.png)
 
 ## Inventarizace
+
+[]() - založení inventury
+
+[StockTakingAll](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=StockTakingAll) - načtení seznamu inventur
+
+* **Parametry zprávy:**
+ * ID_Login: 
+ * ID_Unit: (identifikátor jednotky)
+
+![Minimal working example - StockTakingAll](images/StockTakingAll.png)
+
+[StockTakingDetail](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=StockTakingDetail) - detail inventury
+
+* **Parametry zprávy:**
+ * ID_Login: 
+ * ID: (identifikátor inventury)
+
+![Minimal working example - StockTakingDetail](images/StockTakingDetail.png)
+
+[StockTakingWarehouseItemInsert]() - inventarizace jedné položky
+
+* **Parametry zprávy:**
+ * ID_Login: 
+ * ID_StockTaking: (identifikátor konkrétní instance inventarizace)
+ * ID_WarehouseItem: (identifikátor inventarizovaného předmětu)
+
+![Minimal working example - StockTakingWarehouseItemInsert](images/StockTakingWarehouseItemInsert.png)
