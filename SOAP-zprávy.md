@@ -67,3 +67,12 @@ Přehled použitých SOAP zpráv pro jednotlivé agendy/stránky:
  * ID_WarehouseItem: (identifikátor inventarizovaného předmětu)
 
 ![Minimal working example - StockTakingWarehouseItemInsert](images/StockTakingWarehouseItemInsert.png)
+
+[WarehouseItemAllStockTaking](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=WarehouseItemAllStockTaking) - načtení seznamu inventarizovaných položek
+
+* **Parametry zprávy:**
+ * ID_Login: 
+ * ID_StockTaking: (identifikátor konkrétní instance inventarizace)
+ * ID_Warehouse: (identifikátor skladu - jedná se o sklad, který musí být )
+
+![Minimal working example - WarehouseItemAllStockTaking](images/WarehouseItemAllStockTaking.png)
