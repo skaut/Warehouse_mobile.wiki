@@ -11,6 +11,8 @@ Přehled použitých SOAP zpráv pro jednotlivé agendy/stránky:
  * IsInStock: false
  * IsCommercial: false 
 
+![Minimal working example - WarehouseItemAllBorrowable](images/WarehouseItemAllBorrowable.png)
+
 [WarehouseItemReservationInsert](https://test-is.skaut.cz/JunakWebservice/Material.asmx?op=WarehouseItemReservationInsert) - žádost o rezervaci
 * Parametry zprávy (minimal working example):
  * Pozor: Nutno obalit do warehouseItemReservation
