@@ -28,6 +28,4 @@ Pro vývoj aplikace byl zvolen framework [NativeScript](https://www.nativescript
 
 <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-inventory.png" alt="Inventarizace (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-inventory.png" alt="Inventarizace (Android)" width="300">
 
-<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-inventory-selected.png" alt="Inventarizace (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-inventory-selected.png" alt="Inventarizace (Android)" width="300">
-
 <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-inventorized.png" alt="Inventarizace (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-inventorized.png" alt="Inventarizace (Android)" width="300">
