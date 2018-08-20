@@ -3,3 +3,5 @@
 # Stavový diagram
 
 # ERD
+
+![Entity-relationship diagram](images/ERD.svg)
