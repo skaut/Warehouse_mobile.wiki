@@ -1,3 +1,6 @@
+Přihlašovací stránka je vytvořena tak, aby bylo možné ji použít i v jiných aplikacích. Zde je popis její integrace.
+
+
 **Existují dvě varianty integrace loginu:**
 * A) Využít čistě login request a login request parser (málo souborů).
 * B) Využít proces přihlášení skládající se z login requestu, userDetail requestu a userRoleAll requestu + parsování odpovědí (podstatně více souborů).
