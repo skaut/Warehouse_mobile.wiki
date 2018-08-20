@@ -14,5 +14,4 @@ Pro vývoj aplikace byl zvolen framework [NativeScript](https://www.nativescript
 ## Screenshots
 
 ### Login page
-<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-login.png" alt="Login page (iOS)" width="400">
-<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-login.png" alt="Login page (Android)" width="400">
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-login.png" alt="Login page (iOS)" width="300" <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-login.png" alt="Login page (Android)" width="300">
