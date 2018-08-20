@@ -11,5 +11,8 @@ Pro vývoj aplikace byl zvolen framework [NativeScript](https://www.nativescript
 * rezervace položek (1. krok - žádost o rezervaci)
 * inventarizace majetku (vyžaduje již založenou inventarizaci ve skautISu)
 
-![Login page (iOS)](images/ios-login.png "Login page (iOS)") 
-![Login page (Android OS)](images/android-login.png "Login page (Android)")
+## Screenshots
+
+### Login page
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-login.png" alt="Login page (iOS)" width="400">
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-login.png" alt="Login page (Android)" width="400">
