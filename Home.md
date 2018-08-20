@@ -11,3 +11,23 @@ Pro vývoj aplikace byl zvolen framework [NativeScript](https://www.nativescript
 * rezervace položek (1. krok - žádost o rezervaci)
 * inventarizace majetku (vyžaduje již založenou inventarizaci ve skautISu)
 
+# Snímky obrazovek
+
+## Přihlašovací obrazovka
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-login.png" alt="Přihlašovací obrazovka (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-login.png" alt="Přihlašovací obrazovka (Android)" width="300">
+
+
+## Dostupné sklady
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-warehouses.png" alt="Dostupné sklady (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-warehouses.png" alt="Dostupné sklady (Android)" width="300">
+
+## Detail položky (agenda rezervace)
+
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-reservation.png" alt="Detail položky (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-reservation.png" alt="Detail položky (Android)" width="300">
+
+## Inventarizace 
+
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-inventory.png" alt="Inventarizace (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-inventory.png" alt="Inventarizace (Android)" width="300">
+
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-inventory-selected.png" alt="Inventarizace (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-inventory-selected.png" alt="Inventarizace (Android)" width="300">
+
+<img src="https://github.com/skaut/Warehouse_mobile/wiki/images/ios-inventorized.png" alt="Inventarizace (iOS)" width="300"> <img src="https://github.com/skaut/Warehouse_mobile/wiki/images/android-inventorized.png" alt="Inventarizace (Android)" width="300">
